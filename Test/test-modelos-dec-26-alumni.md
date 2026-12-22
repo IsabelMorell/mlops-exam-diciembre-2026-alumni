@@ -81,7 +81,7 @@
 * C. `docker compose ps` para comprobar rápidamente el estado de los servicios y verificar si el contenedor salió con un código de error.
 * D. `docker compose restart --trace` para reanudar el contenedor fallido imprimiendo automáticamente las últimas líneas de salida estándar.
 
-**Respuesta: a** 
+**Respuesta: a,c** 
 
 
 
